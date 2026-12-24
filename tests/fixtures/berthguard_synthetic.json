@@ -1,0 +1,14 @@
+{
+  "synthetic": true,
+  "note": "SYNTHETIC TEST FIXTURE. Not a real vessel, berth, or client. Every field is invented for testing.",
+  "vessel_ref": "SYN-MY-001",
+  "berth_id": "SYN-Q1",
+  "requested_date": "2026-12-24",
+  "loa_m": 42.0,
+  "berth_max_loa_m": 60.0,
+  "stay_hours": 6,
+  "wind_knots": 8,
+  "wave_m": 0.4,
+  "visibility_km": 10,
+  "pilot_available": true
+}

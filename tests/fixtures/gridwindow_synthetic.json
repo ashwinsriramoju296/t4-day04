@@ -1,0 +1,12 @@
+{
+  "synthetic": true,
+  "note": "SYNTHETIC TEST FIXTURE. Not a real grid operator, substation, or client. Every field is invented for testing.",
+  "substation_ref": "SYN-SUB-001",
+  "window_start_hour": 1,
+  "window_hours": 4,
+  "load_headroom_pct": 32,
+  "renewables_forecast_band": "low",
+  "crew_available": true,
+  "asset_criticality": 4,
+  "weather_risk": 0.1
+}
